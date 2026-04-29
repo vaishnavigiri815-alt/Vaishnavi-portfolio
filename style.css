@@ -1,0 +1,190 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+/* Navbar */
+
+header{
+    background:black;
+    padding:15px 50px;
+    position:sticky;
+    top:0;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:cyan;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+}
+
+.nav-links li{
+    margin-left:20px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+}
+
+.menu-btn{
+    display:none;
+    font-size:25px;
+    cursor:pointer;
+}
+
+/* Home */
+
+/* Home Section */
+.home{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 100px 10%;
+    flex-wrap: wrap;
+}
+
+/* Text */
+.home-text h1{
+    font-size: 45px;
+}
+
+.home-text p{
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.home-text button{
+    padding: 10px 20px;
+    border: none;
+    background: black;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Image */
+.home-image img{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid black;
+}
+
+.home-buttons{
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.resume-btn{
+    background: crimson;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.resume-btn:hover{
+    opacity: 0.8;
+}
+
+/* Sections */
+
+section{
+    padding:70px 50px;
+}
+
+h2{
+    margin-bottom:20px;
+    color:cyan;
+}
+
+/* Skills */
+
+.skill-box{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.skill-box div{
+    background:#222;
+    padding:15px 25px;
+    border-radius:10px;
+}
+
+/* Projects */
+
+.project-container{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.project-card{
+    background:#222;
+    padding:20px;
+    width:250px;
+    border-radius:10px;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:black;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .nav-links{
+        display:none;
+        flex-direction:column;
+        background:black;
+        position:absolute;
+        top:70px;
+        right:0;
+        width:200px;
+        padding:20px;
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
+
+    .menu-btn{
+        display:block;
+    }
+
+    .home h1{
+        font-size:35px;
+    }
+
+    section{
+        padding:50px 20px;
+    }
+
+}
